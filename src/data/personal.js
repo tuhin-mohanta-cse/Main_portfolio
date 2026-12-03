@@ -7,7 +7,7 @@ export const personal = {
   headline: 'Full-Stack & Java Developer',
   degree: 'B.Tech, Computer Science & Engineering',
   location: 'Bankura, West Bengal, India',
-  email: 'tuhinmohanta508@gmail.com',
+  email: 'tuhinmohanta792@gmail.com',
  
   github: 'https://github.com/tuhin-mohanta-cse',
   githubHandle: 'github.com/tuhin-mohanta-cse',
