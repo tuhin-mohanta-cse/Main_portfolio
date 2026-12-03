@@ -33,6 +33,15 @@ export const certifications = [
     issuer: 'NASSCOM via Skill India Digital Hub',
     meta: 'Completed 31 Oct 2026 · 1 hour',
   },
+  {
+    id: 'digital-literacy',
+    kind: 'Certification',
+    icon: 'Award',
+    title: 'Digital Literacy',
+    issuer: 'Anudip Foundation in Collaboration with Microsoft India & Larsen & Toubro',
+    meta: '30 Nov 2022',
+    foil: true,
+},
 ]
 
 // Add real awards / wins here — the Achievements block appears automatically once this has items.
