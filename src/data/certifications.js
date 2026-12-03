@@ -42,6 +42,15 @@ export const certifications = [
     meta: '30 Nov 2022',
     foil: true,
 },
+{
+    id: 'iit-dhanbad-cryptography',
+    kind: 'Certification',
+    icon: 'GraduationCap',
+    title: 'Mathematical Foundation on Number Theory and Cryptography',
+    issuer: 'Department of CSE, IIT (ISM) Dhanbad | Sponsored by MeitY, Government of India',
+    meta: '09 Nov 2026 – 13 Nov 2026 | 5-Day Short Term Course',
+    foil: true,
+},
 ]
 
 // Add real awards / wins here — the Achievements block appears automatically once this has items.
