@@ -51,6 +51,15 @@ export const certifications = [
     meta: '09 Nov 2026 – 13 Nov 2026 | 5-Day Short Term Course',
     foil: true,
 },
+{
+    id: 'ita-certificate',
+    kind: 'Certification',
+    icon: 'Computer',
+    title: 'Certificate in Information Technology Application',
+    issuer: 'Youth Computer Training Centre, Government of West Bengal',
+    meta: 'Jul 2024 – Dec 2024 | Grade A',
+    foil: true,
+},
 ]
 
 // Add real awards / wins here — the Achievements block appears automatically once this has items.
