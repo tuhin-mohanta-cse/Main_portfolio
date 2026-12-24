@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Menu, X, Home, User, Code2, GraduationCap, FolderGit2, Award, Mail, ArrowUpRight } from 'lucide-react'
+import { Menu, X, Home, User, Code2, GraduationCap, FolderGit2, Award, Mail, ArrowUpRight, Briefcase } from 'lucide-react'
 import { navItems } from '../data/navigation'
 import { personal } from '../data/personal'
 import useScrollSpy from '../hooks/useScrollSpy'
@@ -10,7 +10,7 @@ import { ease } from '../animations/config'
 import ResumeButton from './ResumeButton'
 import SocialLinks from './SocialLinks'
 
-const icons = { Home, User, Code2, GraduationCap, FolderGit2, Award, Mail }
+const icons = { Home, User, Code2, GraduationCap, FolderGit2, Award, Mail, Briefcase }
 const ids = navItems.map((n) => n.id)
 
 /**
