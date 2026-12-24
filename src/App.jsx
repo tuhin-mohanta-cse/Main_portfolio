@@ -12,6 +12,7 @@ import Certifications from './sections/Certifications'
 import Contact from './sections/Contact'
 import Education from './sections/Education'
 import Hero from './sections/Hero'
+import Internships from './sections/Internships'
 import Projects from './sections/Projects'
 import Skills from './sections/Skills'
 
@@ -72,6 +73,7 @@ export default function App() {
         <About />
         <Skills />
         <Education />
+        <Internships />
         <Projects />
         <Certifications />
         <Contact />
