@@ -1,0 +1,22 @@
+.intern__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 1.5rem;
+}
+.intern {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 1.8rem;
+  border: 1px solid rgba(11, 11, 12, 0.12);
+  border-radius: 28px;
+  background: #fff;
+  color: var(--ink);
+}
+.intern h3 { font: 700 1.5rem var(--font-ui); }
+.intern h4 { margin-top: 0.8rem; font: 700 1.05rem var(--font-ui); }
+.intern__meta, .intern__tech, .intern__cert { font-size: 0.8rem; color: var(--grey); }
+.intern__company { font-weight: 600; color: var(--orange); }
+.intern__list { padding-left: 1.1rem; list-style: disc; font-size: 0.9rem; line-height: 1.7; }
+.intern__actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: auto; padding-top: 0.8rem; }
